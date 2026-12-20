@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://bycomplex.dev"><img src="cards/falcon.svg" width="32%" alt="Project Falcon, a browser map game in progress"></a>
   <a href="https://bycomplex.dev"><img src="cards/helios.svg" width="32%" alt="Project Helios, a CLI tool to organize music in progress"></a>
-  <a href="https://bycomplex.dev"><img src="cards/gold.svg" width="32%" alt="Project Gold, a video game backlog app in progress"></a>
+  <a href="https://bycomplex.dev"><img src="cards/gold.svg?v=2" width="32%" alt="Project Gold, a video game backlog app in progress"></a>
 </p>
 
 <p align="center">
